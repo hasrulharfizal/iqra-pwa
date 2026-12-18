@@ -1,0 +1,27 @@
+{
+  "jilid": 1,
+  "title": "Iqra' 1 — Huruf Berbaris Atas",
+  "lessons": [
+    {
+      "id": "i1-01",
+      "arabic": "أَ",
+      "transliteration": "a",
+      "audio": "/audio/iqra-1/a.mp3",
+      "choices": ["a", "ba", "ta"]
+    },
+    {
+      "id": "i1-02",
+      "arabic": "بَ",
+      "transliteration": "ba",
+      "audio": "/audio/iqra-1/ba.mp3",
+      "choices": ["ta", "ba", "ja"]
+    },
+    {
+      "id": "i1-03",
+      "arabic": "تَ",
+      "transliteration": "ta",
+      "audio": "/audio/iqra-1/ta.mp3",
+      "choices": ["tha", "ta", "a"]
+    }
+  ]
+}
